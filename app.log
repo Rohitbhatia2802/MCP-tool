@@ -1,0 +1,36 @@
+2024-01-15 08:12:03 INFO  Starting application server on port 8080
+2024-01-15 08:12:04 INFO  Connected to database successfully
+2024-01-15 08:12:10 INFO  User 'admin' logged in
+2024-01-15 08:15:22 INFO  Processing request GET /api/users
+2024-01-15 08:15:23 ERROR Traceback (most recent call last):
+2024-01-15 08:15:23 ERROR   File "src/main.py", line 42, in get_users
+2024-01-15 08:15:23 ERROR     result = user_list[index]
+2024-01-15 08:15:23 ERROR IndexError: list index out of range
+2024-01-15 08:15:23 ERROR Request failed: GET /api/users — returned 500
+2024-01-15 08:20:01 INFO  Scheduled job: cleanup_temp_files started
+2024-01-15 08:20:02 ERROR Traceback (most recent call last):
+2024-01-15 08:20:02 ERROR   File "src/utils.py", line 17, in divide_total
+2024-01-15 08:20:02 ERROR     return total / count
+2024-01-15 08:20:02 ERROR ZeroDivisionError: division by zero
+2024-01-15 08:20:02 ERROR cleanup_temp_files failed — aborting job
+2024-01-15 08:25:44 INFO  Processing request POST /api/orders
+2024-01-15 08:25:45 ERROR Traceback (most recent call last):
+2024-01-15 08:25:45 ERROR   File "src/orders.py", line 88, in create_order
+2024-01-15 08:25:45 ERROR     price = item["price"] * item["quantity"]
+2024-01-15 08:25:45 ERROR TypeError: unsupported operand type(s) for *: 'str' and 'int'
+2024-01-15 08:25:45 ERROR Order creation failed for user_id=1042
+2024-01-15 08:30:10 INFO  Health check passed
+2024-01-15 08:35:55 ERROR Traceback (most recent call last):
+2024-01-15 08:35:55 ERROR   File "src/main.py", line 76, in load_config
+2024-01-15 08:35:55 ERROR     config = json.loads(config_str)
+2024-01-15 08:35:55 ERROR   File "/usr/lib/python3.10/json/__init__.py", line 346, in loads
+2024-01-15 08:35:55 ERROR json.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2024-01-15 08:35:55 ERROR Failed to load configuration — using defaults
+2024-01-15 08:40:30 INFO  Processing request GET /api/dashboard
+2024-01-15 08:40:31 ERROR Traceback (most recent call last):
+2024-01-15 08:40:31 ERROR   File "src/dashboard.py", line 33, in render_stats
+2024-01-15 08:40:31 ERROR     username = user_data["name"].upper()
+2024-01-15 08:40:31 ERROR AttributeError: 'NoneType' object has no attribute 'upper'
+2024-01-15 08:40:31 ERROR Dashboard render failed for session_id=abc123
+2024-01-15 08:45:00 INFO  Backup job completed successfully
+2024-01-15 08:50:12 INFO  200 OK GET /api/products (45ms)

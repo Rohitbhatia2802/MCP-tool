@@ -1,0 +1,15 @@
+# Secret keys — NEVER commit these
+.env
+
+# Auto-generated fix reports
+fix_report_*.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
